@@ -6,7 +6,7 @@ import {
 
 export class GoWAPIApi implements ICredentialType {
     name = 'gowapiApi';
-    displayName = 'GoWAPI';
+    displayName = 'GoWAPI API';
     properties: INodeProperties[] = [
         {
             displayName: 'Host URL',

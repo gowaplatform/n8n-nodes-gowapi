@@ -2498,7 +2498,7 @@ test('GoWAPIv202502.description.properties', () => {
 			"type": "string"
 		},
 		{
-			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://github.com/devlikeapro/waha/raw/core/examples/waha.jpg\"\n}",
+			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://gowapi.dev/public/docs/gowapi.jpg\"\n}",
 			"displayName": "File",
 			"displayOptions": {
 				"show": {
@@ -2772,7 +2772,7 @@ test('GoWAPIv202502.description.properties', () => {
 			"type": "string"
 		},
 		{
-			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://github.com/devlikeapro/waha/raw/core/examples/waha.jpg\"\n}",
+			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://gowapi.dev/public/docs/gowapi.jpg\"\n}",
 			"displayName": "File",
 			"displayOptions": {
 				"show": {
@@ -2915,7 +2915,7 @@ test('GoWAPIv202502.description.properties', () => {
 			"type": "string"
 		},
 		{
-			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://github.com/devlikeapro/waha/raw/core/examples/waha.jpg\"\n}",
+			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://gowapi.dev/public/docs/gowapi.jpg\"\n}",
 			"displayName": "File",
 			"displayOptions": {
 				"show": {
@@ -3058,7 +3058,7 @@ test('GoWAPIv202502.description.properties', () => {
 			"type": "string"
 		},
 		{
-			"default": "{\n  \"mimetype\": \"audio/ogg; codecs=opus\",\n  \"url\": \"https://github.com/devlikeapro/waha/raw/core/examples/dev.likeapro.opus\"\n}",
+			"default": "{\n  \"mimetype\": \"audio/ogg; codecs=opus\",\n  \"url\": \"https://gowapi.dev/public/docs/sample_dev.opus\"\n}",
 			"displayName": "File",
 			"displayOptions": {
 				"show": {
@@ -3177,7 +3177,7 @@ test('GoWAPIv202502.description.properties', () => {
 			"type": "string"
 		},
 		{
-			"default": "{\n  \"mimetype\": \"video/mp4\",\n  \"filename\": \"video.mp4\",\n  \"url\": \"https://github.com/devlikeapro/waha/raw/core/examples/video.mp4\"\n}",
+			"default": "{\n  \"mimetype\": \"video/mp4\",\n  \"filename\": \"video.mp4\",\n  \"url\": \"https://gowapi.dev/public/docs/video_sample.mp4\"\n}",
 			"displayName": "File",
 			"displayOptions": {
 				"show": {
@@ -3370,7 +3370,7 @@ test('GoWAPIv202502.description.properties', () => {
 			"type": "string"
 		},
 		{
-			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://github.com/devlikeapro/waha/raw/core/examples/waha.jpg\"\n}",
+			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://gowapi.dev/public/docs/gowapi.jpg\"\n}",
 			"displayName": "Header Image",
 			"displayOptions": {
 				"show": {
@@ -3444,7 +3444,7 @@ test('GoWAPIv202502.description.properties', () => {
 			"type": "string"
 		},
 		{
-			"default": "[\n  {\n    \"type\": \"reply\",\n    \"text\": \"I am good!\"\n  },\n  {\n    \"type\": \"call\",\n    \"text\": \"Call us\",\n    \"phoneNumber\": \"+1234567890\"\n  },\n  {\n    \"type\": \"copy\",\n    \"text\": \"Copy code\",\n    \"copyCode\": \"4321\"\n  },\n  {\n    \"type\": \"url\",\n    \"text\": \"How did you do that?\",\n    \"url\": \"https://waha.devlike.pro\"\n  }\n]",
+			"default": "[\n  {\n    \"type\": \"reply\",\n    \"text\": \"I am good!\"\n  },\n  {\n    \"type\": \"call\",\n    \"text\": \"Call us\",\n    \"phoneNumber\": \"+1234567890\"\n  },\n  {\n    \"type\": \"copy\",\n    \"text\": \"Copy code\",\n    \"copyCode\": \"4321\"\n  },\n  {\n    \"type\": \"url\",\n    \"text\": \"How did you do that?\",\n    \"url\": \"https://gowapi.dev\"\n  }\n]",
 			"displayName": "Buttons",
 			"displayOptions": {
 				"show": {
@@ -5936,7 +5936,7 @@ test('GoWAPIv202502.description.properties', () => {
 			"type": "string"
 		},
 		{
-			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://github.com/devlikeapro/waha/raw/core/examples/waha.jpg\"\n}",
+			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://gowapi.dev/public/docs/gowapi.jpg\"\n}",
 			"displayName": "Picture",
 			"displayOptions": {
 				"show": {
@@ -6979,7 +6979,7 @@ test('GoWAPIv202502.description.properties', () => {
 			"type": "string"
 		},
 		{
-			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://github.com/devlikeapro/waha/raw/core/examples/waha.jpg\"\n}",
+			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://gowapi.dev/public/docs/gowapi.jpg\"\n}",
 			"displayName": "File",
 			"displayOptions": {
 				"show": {
@@ -7090,7 +7090,7 @@ test('GoWAPIv202502.description.properties', () => {
 			"type": "string"
 		},
 		{
-			"default": "{\n  \"mimetype\": \"audio/ogg; codecs=opus\",\n  \"url\": \"https://github.com/devlikeapro/waha/raw/core/examples/dev.likeapro.opus\"\n}",
+			"default": "{\n  \"mimetype\": \"audio/ogg; codecs=opus\",\n  \"url\": \"https://gowapi.dev/public/docs/sample_dev.opus\"\n}",
 			"displayName": "File",
 			"displayOptions": {
 				"show": {
@@ -7202,7 +7202,7 @@ test('GoWAPIv202502.description.properties', () => {
 			"type": "string"
 		},
 		{
-			"default": "{\n  \"mimetype\": \"video/mp4\",\n  \"filename\": \"video.mp4\",\n  \"url\": \"https://github.com/devlikeapro/waha/raw/core/examples/video.mp4\"\n}",
+			"default": "{\n  \"mimetype\": \"video/mp4\",\n  \"filename\": \"video.mp4\",\n  \"url\": \"https://gowapi.dev/public/docs/video_sample.mp4\"\n}",
 			"displayName": "File",
 			"displayOptions": {
 				"show": {
@@ -9193,7 +9193,7 @@ test('GoWAPIv202502.description.properties', () => {
 			"type": "string"
 		},
 		{
-			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://github.com/devlikeapro/waha/raw/core/examples/waha.jpg\"\n}",
+			"default": "{\n  \"mimetype\": \"image/jpeg\",\n  \"filename\": \"filename.jpg\",\n  \"url\": \"https://gowapi.dev/public/docs/gowapi.jpg\"\n}",
 			"displayName": "File",
 			"displayOptions": {
 				"show": {
