@@ -26,4 +26,4 @@ clean:
 	rm -rf ./dist
 
 up-swagger:
-	wget -qO- https://waha.devlike.pro/swagger/openapi.json | jq '.' > ./nodes/GoWAPI/v202502/openapi.json
+	wget -qO- https://gowapi.dev/public/docs/openapi.json | jq '.' > ./nodes/GoWAPI/v202502/openapi.json

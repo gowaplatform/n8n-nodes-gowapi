@@ -13,7 +13,7 @@ import {
 
 function getEvents() {
 	const schemas = doc.components.schemas;
-	const schema = schemas.WAHAWebhookSessionStatus;
+	const schema = schemas.GOWAWebhookSessionStatus;
 	const event = schema.properties.event;
 	return event.enum;
 }
