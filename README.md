@@ -1,6 +1,6 @@
 # @gowaplatform/n8n-nodes-gowapi
 <p align="center">
-  <img src="https://github.com/gowaplatform/n8n-nodes-gowapi/blob/master/GoWAPI+n8n.png?raw=true" width='300'/>
+  <img src="https://github.com/gowaplatform/n8n-nodes-gowapi/blob/main/GoWAPI%2Bn8n.png?raw=true" width='300'/>
 </p>
 
 ## GoWAPI - Best WhatsApp API for Developers and Automators. Build powerful WhatsApp integrations with our easy-to-use REST API.
